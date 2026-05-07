@@ -1,0 +1,22 @@
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Node dependencies
+node_modules/
+studio-abelromi/node_modules/
+
+# Build and cache
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.*
+
+# VS Code local
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

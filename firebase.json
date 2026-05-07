@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "studio-abelromi/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/AbelromiPhotography.html"
+      }
+    ]
+  }
+}
